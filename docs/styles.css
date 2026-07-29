@@ -35,7 +35,7 @@ a {
 
 @media (max-width:800px) {
     .container>h1 {
-        font-size: 5.5rem;
+        font-size: min(5.5rem, 20vw);
         font-weight: bolder;
         text-align: center;
     }
