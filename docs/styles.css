@@ -132,6 +132,12 @@ main {
     text-align: center;
 }
 
+.landing-subtitle {
+    margin: 0 0 1.5rem;
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    text-align: center;
+}
+
 .links {
     display: flex;
     flex-direction: row;
@@ -190,11 +196,32 @@ a:hover {
 .show-more__arrow {
     font-size: 0.85em;
     line-height: 1;
+    animation: show-more-bounce 2.4s ease-in-out infinite;
     transition: transform 180ms ease;
 }
 
 .show-more:hover .show-more__arrow {
-    transform: translateY(2px);
+    animation-play-state: paused;
+}
+
+@keyframes show-more-bounce {
+    0%, 72%, 100% {
+        transform: translateY(0);
+    }
+
+    78% {
+        transform: translateY(0.3rem);
+    }
+
+    84% {
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .show-more__arrow {
+        animation: none;
+    }
 }
 
 .show-more:focus-visible,
