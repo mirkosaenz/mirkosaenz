@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Pagina web personal de Mirko Uriel Sáenz Valiente. Estudiante de Ingeniería Informatica en la UBA.">
+    <meta name="description" content="Página web personal de Mirko Uriel Sáenz Valiente. Estudiante de Ingeniería Informática en la UBA.">
     <title>Mirko Sáenz Valiente</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap"
@@ -14,24 +15,282 @@
 </head>
 
 <body>
-    <div class="container">
-        <h1>mirko</h1>
+    <nav class="section-nav" aria-label="Navegación de secciones">
+        <ul>
+            <li><a href="#inicio" aria-current="location">Inicio</a></li>
+            <li>
+                <a href="#perfil">Perfil</a>
+                <ul class="section-nav__subsections">
+                    <li><a href="#sobre-mi">Sobre mí</a></li>
+                    <li><a href="#educacion">Educación</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#experiencia">Experiencia</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <section class="landing" id="inicio" aria-label="Inicio" tabindex="-1">
+            <div class="container">
+                <h1>mirko</h1>
 
-        <div class="links">
-            <a href="https://github.com/mirkosaenz" class="link" target="_blank" rel="noopener noreferrer">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
-                </svg>
-                <span>GitHub</span>
+                <div class="links">
+                    <a href="https://github.com/mirkosaenz" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/mirko-saenz-valiente/" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+            </div>
+            <a class="show-more" href="#perfil">
+                <span class="show-more__arrow" aria-hidden="true">▼</span>
+                <span>Mostrar más</span>
             </a>
-            <a href="https://www.linkedin.com/in/mirko-saenz-valiente/" class="link" target="_blank" rel="noopener noreferrer">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                </svg>
-                <span>LinkedIn</span>
-            </a>
-        </div>
-    </div>
+        </section>
+
+        <section class="profile-page" id="perfil" aria-labelledby="profile-name" tabindex="-1">
+            <header class="profile-header">
+                <div class="profile-photo-frame">
+                    <img class="profile-photo" src="./imagen_mia.webp" alt="Foto de Mirko Sáenz Valiente">
+                </div>
+                <h1 id="profile-name">Mirko Sáenz Valiente</h1>
+            </header>
+
+            <section class="profile-section" id="sobre-mi" aria-labelledby="about-title" tabindex="-1">
+                <h2 id="about-title">Sobre mí</h2>
+                <p>
+                    Soy <b>estudiante de Ingeniería Informática en la Universidad de Buenos Aires</b>. Durante el año 2027 estaré cursando
+                    el último año de la carrera. Actualmente, me encuentro en búsqueda de una primera experiencia laboral, que me permita poner en práctica los conocimientos adquiridos e incorporar nuevas
+                    herramientas técnicas y sociales.
+                </p>
+            </section>
+
+            <section class="profile-section" id="educacion" aria-labelledby="education-title" tabindex="-1">
+                <h2 id="education-title">Educación</h2>
+                <article class="profile-entry">
+                    <h3>Ingeniería Informática</h3>
+                    <p>Universidad de Buenos Aires · jul. 2022 - Actualidad.</p>
+                    <p style="font-size: 20px; color: rgb(69, 68, 68);">En puertas del último año de la carrera. Egreso previsto para diciembre de 2027.</p>
+                </article>
+                <article class="profile-entry">
+                    <h3>Bachiller universitario en Ciencias de la Ingeniería - Trayecto Informática</h3>
+                    <p>Universidad de Buenos Aires · jul. 2022 - jul. 2025</p>
+                    <p style="font-size: 20px; color: rgb(69, 68, 68);">Promedio: 8.69</p>
+                </article>
+                <article class="profile-entry">
+                    <h3>Itinerario formativo “Asistente en informática”</h3>
+                    <p>E.E.S N°1 Laprida · mar. 2020 - dic. 2022</p>
+                </article>
+            </section>
+
+            <section class="profile-section" id="proyectos" aria-labelledby="projects-title" tabindex="-1">
+                <h2 id="projects-title">Proyectos</h2>
+                <article>
+                    <h3>Sistema de ventas y control para minimercados</h3>
+                    <p>
+                        Cobro de las ventas del minimercado utilizando lectores de códigos de barra, actualización y modificación del catálogo, seguimiento de ventas realizadas.
+                        <br>
+                        Fue implementado para una despensa familiar y continúa utilizándose luego de más de un año y medio.
+                        <br>
+                        El proyecto está totalmente cubierto por pruebas automatizadas, cuenta con <i>pipelines</i> de CI/CD, y pone en práctica las mejores
+                        prácticas de ingeniería de software: desde la especificación de requisitos hasta la escalabilidad y observabilidad.
+                    </p>
+                    <h4>Conceptos aplicados</h4>
+                    <ul class="tag-list">
+                        <li>Pruebas automatizadas</li>
+                        <li>CI/CD</li>
+                        <li>Especificación de requisitos</li>
+                        <li>Escalabilidad</li>
+                        <li>Observabilidad</li>
+                    </ul>
+                    <h4>Tecnologías utilizadas</h4>
+                    <ul class="tag-list">
+                        <li>Java</li>
+                        <li>JavaFX</li>
+                        <li>Python</li>
+                        <li>Flask</li>
+                        <li>PostgreSQL</li>
+                        <li>Cucumber</li>
+                        <li>Docker</li>
+                        <li>Github Actions</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3 class="project-title">
+                        RoomRTC - Aplicación de videollamadas
+                        <a class="project-link" href="https://github.com/mirkosaenz/Room-RTC" target="_blank" rel="noopener noreferrer" aria-label="Ver RoomRTC en GitHub">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                            </svg>
+                            <span>Ver en GitHub</span>
+                        </a>
+                    </h3>
+                    <p>
+                        La aplicación permite realizar videollamadas e intercambiar archivos utilizando conexiones P2P entre los usuarios, realizadas gracias a un servidor
+                        de <i>signaling</i>. Está escrita puramente en <i>Rust</i>, y funciona con una implementación propia del protocolo <i>WebRTC</i>. Aplica conceptos de
+                        concurrencia, transmisión de contenido multimedia y arquitectura de sistemas de bajo nivel.
+                    </p>
+                    <h4>Conceptos aplicados</h4>
+                    <ul class="tag-list">
+                        <li>Concurrencia</li>
+                        <li>Conexiones P2P</li>
+                        <li>Protocolos de red</li>
+                        <li>Transmisión multimedia</li>
+                        <li>Sistemas Cliente-Servidor</li>
+                    </ul>
+                    <h4>Tecnologías utilizadas</h4>
+                    <ul class="tag-list">
+                        <li>Rust</li>
+                        <li>WebRTC</li>
+                        <li>TCP/UDP</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3 class="project-title">
+                        Sitio web personal
+                        <a class="project-link" href="https://github.com/mirkosaenz/mirkosaenz" target="_blank" rel="noopener noreferrer" aria-label="Ver el sitio web personal en GitHub">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                            </svg>
+                            <span>Ver en GitHub</span>
+                        </a>
+                    </h3>
+                    <p>
+                        La realización de este sitio web surgió como un proyecto para poner en práctica el despliegue de aplicaciones en internet.
+                        Me permitió abordar el proceso de registrar un dominio, configurar servidores DNS, subir contenido y monitorear la disponibilidad.
+                    </p>
+                    <h4>Conceptos aplicados</h4>
+                    <ul class="tag-list">
+                        <li>CI/CD</li>
+                        <li>Despliegue a producción</li>
+                        <li>Arquitectura de software</li>
+                        <li>Recolección de requisitos</li>
+                        <li>Internet</li>
+                        <li>DNS</li>
+                        <li>Observabilidad</li>
+                    </ul>
+                    <h4>Tecnologías utilizadas</h4>
+                    <ul class="tag-list">
+                        <li>Docker</li>
+                        <li>Github Actions</li>
+                    </ul>
+                </article>
+            </section>
+
+            <section class="profile-section" id="habilidades" aria-labelledby="skills-title" tabindex="-1">
+                <h2 id="skills-title">Habilidades</h2>
+                <p>
+                    Gracias a mi formación académica y al desarrollo de proyectos, he podido introducirme y adquirir conocimientos sobre una gran diversidad
+                    de aspectos de la Ingeniería Informática. El principal enfoque adquirido fue la <b>automatización de la información</b>,
+                    mediante el <b>desarrollo y despliegue de <i>software</i></b> escalable, aplicando conceptos de 
+                    escalabilidad, integración continua, arquitectura de sistemas, etc. También he podido aprender y desarrollar soluciones utilizando análisis de datos, <i>Machine Learning</i> y gestión de bases de datos.
+                    <br>
+                    Algunas de las herramientas que he usado con más frecuencia son: <i>Python</i>, <i>Rust</i>, <i>Git</i>, <i>SQL</i>, <i>Docker</i> y <i>Linux</i>.
+                    <br>
+                    El carácter profundo de mi formación me permite adentrarme y aprovechar las herramientas que se requieran, gracias a la comprensión
+                    y el manejo de cada una de las capas de abstracción que las componen.
+                </p>
+            </section>
+        </section>
+    </main>
+    <script>
+        const topLevelNavLinks = [...document.querySelectorAll(".section-nav > ul > li > a")];
+        const topLevelSections = topLevelNavLinks
+            .map((link) => document.querySelector(link.hash))
+            .filter(Boolean);
+
+        const updateCurrentSection = () => {
+            const marker = window.innerHeight / 2;
+            const currentTopLevelSection = topLevelSections
+                .filter((section) => {
+                    const bounds = section.getBoundingClientRect();
+                    return bounds.top <= marker && bounds.bottom > marker;
+                })
+                .sort((first, second) =>
+                    first.getBoundingClientRect().top - second.getBoundingClientRect().top
+                )
+                .pop();
+
+            topLevelNavLinks.forEach((link) => {
+                if (currentTopLevelSection && link.hash === `#${currentTopLevelSection.id}`) {
+                    link.setAttribute("aria-current", "location");
+                } else {
+                    link.removeAttribute("aria-current");
+                }
+            });
+        };
+
+        const sectionObserver = new IntersectionObserver(updateCurrentSection, {
+            rootMargin: "-49% 0px -49% 0px",
+            threshold: 0
+        });
+        topLevelSections.forEach((section) => sectionObserver.observe(section));
+        updateCurrentSection();
+
+        const showMore = document.querySelector(".show-more");
+        const profile = document.querySelector("#perfil");
+        let scrollAnimation = null;
+
+        showMore.addEventListener("click", (event) => {
+            if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+                return;
+            }
+
+            event.preventDefault();
+            if (window.location.hash !== showMore.hash) {
+                window.history.pushState(null, "", showMore.hash);
+            }
+
+            if (scrollAnimation !== null) {
+                window.cancelAnimationFrame(scrollAnimation);
+            }
+
+            const startY = window.scrollY;
+            const targetY = profile.getBoundingClientRect().top + startY;
+            const duration = 900;
+            const root = document.documentElement;
+            root.classList.add("is-custom-scrolling");
+
+            const finishScroll = () => {
+                root.classList.remove("is-custom-scrolling");
+                scrollAnimation = null;
+                profile.focus({ preventScroll: true });
+            };
+
+            if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || startY === targetY) {
+                window.scrollTo(0, targetY);
+                finishScroll();
+                return;
+            }
+
+            let startTime = null;
+            const animateScroll = (currentTime) => {
+                if (startTime === null) {
+                    startTime = currentTime;
+                }
+
+                const progress = Math.min((currentTime - startTime) / duration, 1);
+                const easedProgress = 1 - Math.pow(1 - progress, 3);
+                window.scrollTo(0, startY + (targetY - startY) * easedProgress);
+
+                if (progress < 1) {
+                    scrollAnimation = window.requestAnimationFrame(animateScroll);
+                } else {
+                    finishScroll();
+                }
+            };
+
+            scrollAnimation = window.requestAnimationFrame(animateScroll);
+        });
+    </script>
 </body>
 
 </html>
