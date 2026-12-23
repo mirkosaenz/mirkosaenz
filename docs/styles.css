@@ -123,6 +123,10 @@ main {
 }
 
 @media (max-width: 760px) {
+    .cv-button {
+        position: absolute;
+    }
+
     .section-nav {
         display: none;
     }
