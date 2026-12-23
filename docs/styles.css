@@ -17,6 +17,29 @@ body {
     font-style: normal;
 }
 
+.cv-button {
+    position: fixed;
+    z-index: 20;
+    inset-block-start: 2rem;
+    inset-inline-end: 2rem;
+    padding: 0.55rem 1rem;
+    border-radius: 0.25rem;
+    background-color: #454638;
+    color: #f5f4e8;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.cv-button:hover {
+    background-color: #59613c;
+    color: #f5f4e8;
+}
+
+.cv-button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 0.2rem;
+}
+
 main {
     box-sizing: border-box;
     width: 100%;
