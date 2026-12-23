@@ -11,7 +11,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="./styles.css?v=e6ce451a">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/devicon.min.css">
+    <link rel="stylesheet" href="./styles.css?v=infinite-technology-carousels-3">
 </head>
 
 <body>
@@ -25,7 +26,7 @@
                     <li><a href="#educacion">Educación</a></li>
                     <li><a href="#proyectos">Proyectos</a></li>
                     <li><a href="#habilidades">Habilidades</a></li>
-                    <li><a href="#experiencia">Experiencia</a></li>
+                    <li><a href="#tecnologias">Tecnologías</a></li>
                 </ul>
             </li>
         </ul>
@@ -121,7 +122,7 @@
                         <li>PostgreSQL</li>
                         <li>Cucumber</li>
                         <li>Docker</li>
-                        <li>Github Actions</li>
+                        <li>GitHub Actions</li>
                     </ul>
                 </article>
                 <article>
@@ -181,7 +182,7 @@
                     <h4>Tecnologías utilizadas</h4>
                     <ul class="tag-list">
                         <li>Docker</li>
-                        <li>Github Actions</li>
+                        <li>GitHub Actions</li>
                     </ul>
                 </article>
             </section>
@@ -189,16 +190,84 @@
             <section class="profile-section" id="habilidades" aria-labelledby="skills-title" tabindex="-1">
                 <h2 id="skills-title">Habilidades</h2>
                 <p>
-                    Gracias a mi formación académica y al desarrollo de proyectos, he podido introducirme y adquirir conocimientos sobre una gran diversidad
-                    de aspectos de la Ingeniería Informática. El principal enfoque adquirido fue la <b>automatización de la información</b>,
-                    mediante el <b>desarrollo y despliegue de <i>software</i></b> escalable, aplicando conceptos de 
-                    escalabilidad, integración continua, arquitectura de sistemas, etc. También he podido aprender y desarrollar soluciones utilizando análisis de datos, <i>Machine Learning</i> y gestión de bases de datos.
-                    <br>
-                    Algunas de las herramientas que he usado con más frecuencia son: <i>Python</i>, <i>Rust</i>, <i>Git</i>, <i>SQL</i>, <i>Docker</i> y <i>Linux</i>.
-                    <br>
                     El carácter profundo de mi formación me permite adentrarme y aprovechar las herramientas que se requieran, gracias a la comprensión
                     y el manejo de cada una de las capas de abstracción que las componen.
                 </p>
+                <p>Algunas de las habilidades que he desarrollado son:</p>
+                <ul class="skill-list">
+                    <li>Automatización de la información</li>
+                    <li>Desarrollo de software escalable, testeable y seguro</li>
+                    <li>Análisis de datos</li>
+                    <li>Gestión de bases de datos</li>
+                </ul>
+            </section>
+
+            <section class="profile-section" id="tecnologias" aria-labelledby="technologies-title" tabindex="-1">
+                <h2 id="technologies-title">Tecnologías</h2>
+                <div class="technology-groups">
+                    <section class="technology-group" aria-labelledby="everyday-tech-title">
+                        <h3 id="everyday-tech-title">Uso cotidiano</h3>
+                        <div class="technology-carousel" role="region" aria-roledescription="carrusel" aria-label="Tecnologías de uso cotidiano">
+                            <div class="technology-carousel__controls">
+                                <button class="technology-carousel__button" type="button" aria-label="Ver tecnologías anteriores de uso cotidiano" aria-controls="everyday-tech-carousel" data-carousel-prev>
+                                    <svg class="technology-carousel__icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="m15 18-6-6 6-6" />
+                                    </svg>
+                                </button>
+                                <button class="technology-carousel__button" type="button" aria-label="Ver tecnologías siguientes de uso cotidiano" aria-controls="everyday-tech-carousel" data-carousel-next>
+                                    <svg class="technology-carousel__icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="m9 18 6-6-6-6" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <ul class="technology-grid technology-carousel__viewport" id="everyday-tech-carousel" tabindex="0">
+                                    <li><i class="devicon-docker-plain" aria-hidden="true"></i><span>Docker</span></li>
+                                    <li><i class="devicon-linux-plain" aria-hidden="true"></i><span>Linux</span></li>
+                                    <li><i class="devicon-git-plain" aria-hidden="true"></i><span>Git</span></li>
+                                    <li>
+                                        <svg class="technology-icon technology-icon--sql" viewBox="0 0 48 48" aria-hidden="true">
+                                            <text x="24" y="34" text-anchor="middle">SQL</text>
+                                        </svg>
+                                        <span>SQL</span>
+                                    </li>
+                                    <li><i class="devicon-rust-original" aria-hidden="true"></i><span>Rust</span></li>
+                                    <li><i class="devicon-python-plain" aria-hidden="true"></i><span>Python</span></li>
+                            </ul>
+                        </div>
+                    </section>
+                    <section class="technology-group" aria-labelledby="project-tech-title">
+                        <h3 id="project-tech-title">Utilizadas en algún proyecto</h3>
+                        <div class="technology-carousel" role="region" aria-roledescription="carrusel" aria-label="Tecnologías utilizadas en algún proyecto">
+                            <div class="technology-carousel__controls">
+                                <button class="technology-carousel__button" type="button" aria-label="Ver tecnologías anteriores utilizadas en algún proyecto" aria-controls="project-tech-carousel" data-carousel-prev>
+                                    <svg class="technology-carousel__icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="m15 18-6-6 6-6" />
+                                    </svg>
+                                </button>
+                                <button class="technology-carousel__button" type="button" aria-label="Ver tecnologías siguientes utilizadas en algún proyecto" aria-controls="project-tech-carousel" data-carousel-next>
+                                    <svg class="technology-carousel__icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="m9 18 6-6-6-6" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <ul class="technology-grid technology-carousel__viewport" id="project-tech-carousel" tabindex="0">
+                                    <li><i class="devicon-java-plain" aria-hidden="true"></i><span>Java</span></li>
+                                    <li><i class="devicon-go-plain" aria-hidden="true"></i><span>Go</span></li>
+                                    <li><i class="devicon-c-plain" aria-hidden="true"></i><span>C</span></li>
+                                    <li><i class="devicon-neo4j-plain" aria-hidden="true"></i><span>Neo4J</span></li>
+                                    <li><i class="devicon-mongodb-plain" aria-hidden="true"></i><span>MongoDB</span></li>
+                                    <li>
+                                        <svg class="technology-icon technology-icon--wireshark" viewBox="0 0 24 24" aria-hidden="true">
+                                            <path d="m2.95 0c-1.62 0-2.95 1.32-2.95 2.95v18.1c0 1.63 1.32 2.95 2.95 2.95h18.1c1.62 0 2.95-1.32 2.95-2.95v-18.1c-.00024-1.63-1.32-2.95-2.95-2.95zm0 1.09h18.1c1.04 0 1.85.818 1.85 1.86v14h-5.27c-.335-.796-2.57-6.47.283-10.9a.516.517 0 0 0-.443-.794c-5.24.0827-8.2 3.19-9.74 6.21-1.35 2.64-1.63 4.91-1.69 5.53h-4.95v-14c0-1.04.817-1.86 1.85-1.86zm13.6 5.24c-2.62 5.24.248 11.4.248 11.4a.516.517 0 0 0 .469.301h5.62v3.05c0 1.04-.817 1.86-1.85 1.86h-18.1c-1.04 0-1.85-.818-1.85-1.86v-3.05h5.39a.516.517 0 0 0 .514-.477s.226-2.8 1.66-5.62c1.34-2.62 3.67-5.17 7.91-5.57z" />
+                                        </svg>
+                                        <span>Wireshark</span>
+                                    </li>
+                                    <li><i class="devicon-scikitlearn-plain" aria-hidden="true"></i><span>SkLearn</span></li>
+                                    <li><i class="devicon-apachespark-plain" aria-hidden="true"></i><span>Spark</span></li>
+                            </ul>
+                        </div>
+                    </section>
+                </div>
             </section>
         </section>
     </main>
@@ -290,6 +359,72 @@
             };
 
             scrollAnimation = window.requestAnimationFrame(animateScroll);
+        });
+
+        document.querySelectorAll(".technology-carousel").forEach((technologyCarousel) => {
+            const viewport = technologyCarousel.querySelector(".technology-carousel__viewport");
+            const previousButton = technologyCarousel.querySelector("[data-carousel-prev]");
+            const nextButton = technologyCarousel.querySelector("[data-carousel-next]");
+            const originalItems = [...viewport.children];
+            const leadingClones = originalItems.map((item) => {
+                const clone = item.cloneNode(true);
+                clone.setAttribute("aria-hidden", "true");
+                return clone;
+            });
+            const trailingClones = originalItems.map((item) => {
+                const clone = item.cloneNode(true);
+                clone.setAttribute("aria-hidden", "true");
+                return clone;
+            });
+            viewport.prepend(...leadingClones);
+            viewport.append(...trailingClones);
+
+            let cycleWidth = 0;
+            let scrollEndTimer = null;
+
+            const setScrollPosition = (position) => {
+                const previousScrollBehavior = viewport.style.scrollBehavior;
+                viewport.style.scrollBehavior = "auto";
+                viewport.scrollLeft = position;
+                viewport.style.scrollBehavior = previousScrollBehavior;
+            };
+
+            const measureCycle = () => {
+                cycleWidth = originalItems[0].getBoundingClientRect().left
+                    - leadingClones[0].getBoundingClientRect().left;
+                setScrollPosition(cycleWidth);
+            };
+
+            const recenterCarousel = () => {
+                if (viewport.scrollLeft < cycleWidth) {
+                    setScrollPosition(viewport.scrollLeft + cycleWidth);
+                } else if (viewport.scrollLeft >= cycleWidth * 2) {
+                    setScrollPosition(viewport.scrollLeft - cycleWidth);
+                }
+            };
+
+            const scheduleRecentering = () => {
+                window.clearTimeout(scrollEndTimer);
+                scrollEndTimer = window.setTimeout(recenterCarousel, 120);
+            };
+
+            const scrollCarousel = (button) => {
+                const gap = Number.parseFloat(window.getComputedStyle(viewport).columnGap) || 0;
+                const distance = originalItems[0].getBoundingClientRect().width + gap;
+                viewport.scrollBy({
+                    left: button * distance,
+                    behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
+                });
+            };
+
+            previousButton.addEventListener("click", () => scrollCarousel(-1));
+            nextButton.addEventListener("click", () => scrollCarousel(1));
+            viewport.addEventListener("scroll", scheduleRecentering, { passive: true });
+            window.addEventListener("resize", () => {
+                window.clearTimeout(scrollEndTimer);
+                measureCycle();
+            });
+            measureCycle();
         });
     </script>
 </body>
